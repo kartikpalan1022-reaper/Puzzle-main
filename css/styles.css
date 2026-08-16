@@ -375,3 +375,71 @@ canvas#sceneCanvas{
   border-color:var(--danger);
   color:#fff;
 }
+
+/* ============================================================
+   GESTURE CONTROLS
+   ============================================================ */
+
+.gesture-controls{
+  flex:0 0 auto;
+  padding:12px 14px 14px;
+  border-top:1px solid var(--gallery-border);
+  background:#faf9f5;
+}
+
+.gesture-controls-title{
+  font-family:var(--mono);
+  font-size:10px;
+  letter-spacing:0.14em;
+  text-transform:uppercase;
+  color:var(--signal-dim);
+  margin-bottom:10px;
+}
+
+.gesture-item{
+  display:flex;
+  align-items:flex-start;
+  gap:9px;
+  padding:7px 0;
+  border-bottom:1px solid rgba(227,224,216,0.7);
+}
+
+.gesture-item:last-child{
+  border-bottom:none;
+  padding-bottom:0;
+}
+
+.gesture-icon{
+  width:30px;
+  min-width:30px;
+  height:30px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:#fff;
+  border:1px solid var(--gallery-border);
+  border-radius:3px;
+  font-size:15px;
+}
+
+.gesture-info{
+  display:flex;
+  flex-direction:column;
+  gap:2px;
+  min-width:0;
+}
+
+.gesture-info strong{
+  font-family:var(--mono);
+  font-size:9.5px;
+  letter-spacing:0.05em;
+  text-transform:uppercase;
+  color:var(--gallery-ink);
+}
+
+.gesture-info span{
+  font-family:var(--sans);
+  font-size:8.5px;
+  line-height:1.35;
+  color:var(--gallery-ink-soft);
+}

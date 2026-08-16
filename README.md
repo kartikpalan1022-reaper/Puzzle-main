@@ -9,6 +9,11 @@ puzzles into a downloadable photo strip.
 
 No backend. No framework. No local package installation required.
 
+
+## 🌐 Live Demo
+
+👉 [Try PuzzleCam Live](https://puzzle-main-rose.vercel.app/)
+
 ## Features
 
 -   Webcam-based photobooth experience
